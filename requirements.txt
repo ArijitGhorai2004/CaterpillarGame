@@ -1,0 +1,5 @@
+# No external dependencies required.
+# This game uses only Python's standard library modules: turtle, random.
+#
+# If 'turtle' fails to import on Linux, install tkinter via your package manager:
+#   sudo apt-get install python3-tk
